@@ -1,2 +1,11 @@
+# Never commit IPA payloads — host them externally
 *.ipa
 ipas/
+
+# OS / editors
+.DS_Store
+.preview-*.html
+
+# Python
+__pycache__/
+*.pyc
