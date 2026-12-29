@@ -1,0 +1,36 @@
+{
+  "slug": "notboring-camera",
+  "name": "(Not Boring) Camera",
+  "bundleIdentifier": "com.andyworks.camera",
+  "developerName": "Andy Works",
+  "subtitle": "Super + Lifetime membership state pinned client-side",
+  "localizedDescription": "(Not Boring) Camera with its membership gate, paywall checks and SimpleCore membership model pinned to an active Super + Lifetime state. The membership screen shows a credit row instead of the community link. RevenueCat is untouched and still refreshes; the patches pin the resulting local state. Capture and widget extensions are not patched.",
+  "category": "photo-video",
+  "tintColor": "#D4D4D8",
+  "icon": "icon.png",
+  "appPermissions": {
+    "entitlements": [
+      "com.apple.developer.associated-domains",
+      "com.apple.developer.kernel.increased-memory-limit",
+      "com.apple.security.application-groups"
+    ],
+    "privacy": {
+      "NSCameraUsageDescription": "The camera will be used to take photos.",
+      "NSLocationWhenInUseUsageDescription": "Securely attach location to photos.",
+      "NSPhotoLibraryAddUsageDescription": "The library will be used to store photos.",
+      "NSPhotoLibraryUsageDescription": "The library will be used to store photos."
+    }
+  },
+  "versions": [
+    {
+      "version": "1.66",
+      "buildVersion": "3",
+      "date": "2026-12-26",
+      "minOSVersion": "18.2",
+      "localizedDescription": "Initial upload — 8 patch sites pin the membership accessor, paywall checks and plan to Super + Lifetime; the membership screen gets a credit link.",
+      "downloadURL": "https://example.invalid/wh1sky/NotBoringCamera-1.66.ipa",
+      "size": 162263953,
+      "sha256": "d9d20ba5b01bac90ed8dcddee9bb24e42c9e30f598722ccb201abee9c8216da4"
+    }
+  ]
+}
