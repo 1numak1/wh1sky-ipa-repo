@@ -1,0 +1,36 @@
+{
+  "slug": "vpn-super",
+  "name": "VPN Super Unlimited Proxy",
+  "bundleIdentifier": "mobi.mobilejump.freevpn",
+  "developerName": "MobileJump",
+  "subtitle": "PremiumService flags unlocked — experimental on LiveContainer",
+  "localizedDescription": "VPN Super with its Swift PremiumService witness table retargeted to always report premium and an in-app credit row added to the burger menu. The app's tunnel, notification and OpenVPN logic lives in four app extensions that are untouched. LiveContainer cannot register app extensions, so the VPN tunnel and notifications will likely not work inside LiveContainer.",
+  "category": "utilities",
+  "tintColor": "#0A9BFF",
+  "icon": "icon.png",
+  "appPermissions": {
+    "entitlements": [
+      "aps-environment",
+      "com.apple.developer.applesignin",
+      "com.apple.developer.networking.networkextension",
+      "com.apple.developer.networking.vpn.api",
+      "com.apple.security.application-groups",
+      "keychain-access-groups"
+    ],
+    "privacy": {
+      "NSUserTrackingUsageDescription": "This helps our ad partners deliver personalized ads to you."
+    }
+  },
+  "versions": [
+    {
+      "version": "2.66.1",
+      "buildVersion": "1223081213",
+      "date": "2026-12-26",
+      "minOSVersion": "16.0",
+      "localizedDescription": "Initial upload — retargets the PremiumService witness table to always report premium and repurposes the 'Rate us' row as a credit link.",
+      "downloadURL": "https://example.invalid/wh1sky/VpnSuper-2.66.1.ipa",
+      "size": 92107510,
+      "sha256": "b9513dde70708317c45f2f9dac08c86836ffc437f21600eb890ba245a51a1327"
+    }
+  ]
+}
