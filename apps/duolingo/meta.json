@@ -1,0 +1,55 @@
+{
+  "slug": "duolingo",
+  "name": "Duolingo: Language & Chess",
+  "bundleIdentifier": "com.duolingo.DuolingoMobile",
+  "developerName": "Duolingo",
+  "subtitle": "Language lessons with client-side Plus/Max flags unlocked",
+  "localizedDescription": "Duolingo's language-learning app with its local subscription getters forced to Plus/Max, client ad flags disabled, and the Terms row repurposed as a credit link. Hearts, energy, course gating and Max AI features are still enforced by Duolingo's servers, so this is a UI/flag unlock rather than a server-side subscription.",
+  "category": "lifestyle",
+  "tintColor": "#58CC02",
+  "icon": "icon.png",
+  "appPermissions": {
+    "entitlements": [
+      "aps-environment",
+      "com.apple.developer.applesignin",
+      "com.apple.developer.associated-domains",
+      "com.apple.developer.devicecheck.appattest-environment",
+      "com.apple.developer.family-controls",
+      "com.apple.developer.in-app-payments",
+      "com.apple.developer.kernel.extended-virtual-addressing",
+      "com.apple.developer.kernel.increased-memory-limit",
+      "com.apple.developer.usernotifications.communication",
+      "com.apple.developer.usernotifications.time-sensitive",
+      "com.apple.security.application-groups",
+      "keychain-access-groups"
+    ],
+    "privacy": {
+      "NSAlarmKitUsageDescription": "Your Streak Alarm will only go off if you’re about to lose your streak.",
+      "NSBluetoothAlwaysUsageDescription": "Bluetooth allows you to connect MIDI devices.",
+      "NSCalendarsFullAccessUsageDescription": "We’ll add a daily learning event to your calendar.",
+      "NSCalendarsWriteOnlyAccessUsageDescription": "We'll add a reminder to your calendar before your free trial ends.",
+      "NSCameraUsageDescription": "Take a photo to use for your Duolingo profile.",
+      "NSContactsUsageDescription": "Your contacts will be securely uploaded to Duolingo to help you find friends.",
+      "NSLocationWhenInUseUsageDescription": "Duolingo uses your current location to find nearby events.",
+      "NSMicrophoneUsageDescription": "Speaking is essential to language learning.",
+      "NSMotionUsageDescription": "Duolingo uses motion data to personalize your experience.",
+      "NSPhotoLibraryAddUsageDescription": "Duolingo saves visual app content to your Photos library when you choose to download it.",
+      "NSPhotoLibraryUsageDescription": "Find an existing photo to use for your Duolingo profile.",
+      "NSRemindersFullAccessUsageDescription": "We'll add a learning to-do to your Reminders.",
+      "NSSpeechRecognitionUsageDescription": "Speaking is essential to language learning.",
+      "NSUserTrackingUsageDescription": "This will be used to show ads relevant to you."
+    }
+  },
+  "versions": [
+    {
+      "version": "7.152.1",
+      "buildVersion": "7.152.1.1",
+      "date": "2026-12-26",
+      "minOSVersion": "18.0",
+      "localizedDescription": "Initial upload — forces DUOUser/SubscriptionState subscription flags true, disables client ad flags, and replaces the English Terms row with a credit link.",
+      "downloadURL": "https://example.invalid/wh1sky/Duolingo-7.152.1.ipa",
+      "size": 207864955,
+      "sha256": "2f806c5eff52d363ca05c29ec27b44a7fdac54fc5ac5093d08e7e5fce91e57e7"
+    }
+  ]
+}
