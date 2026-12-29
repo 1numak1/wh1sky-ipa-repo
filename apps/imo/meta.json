@@ -1,0 +1,62 @@
+{
+  "slug": "imo",
+  "name": "imo – International Calls & Chat",
+  "bundleIdentifier": "imoimiphone",
+  "developerName": "imo.im",
+  "subtitle": "Ad-free client, Premium UI and profile flags unlocked",
+  "localizedDescription": "imo's messaging and calling app with its client-side Premium flag forced true, the Premium honor predicate enabled, and ad-suppression predicates forced on. Premium profile/UI affordances and ad-free paths are unlocked locally; cloud storage, visitor history, caller tunes and other server-enforced quotas are not.",
+  "category": "social",
+  "tintColor": "#1D8FE1",
+  "icon": "icon.png",
+  "appPermissions": {
+    "entitlements": [
+      "aps-environment",
+      "com.apple.developer.applesignin",
+      "com.apple.developer.associated-domains",
+      "com.apple.developer.avfoundation.multitasking-camera-access",
+      "com.apple.developer.icloud-container-environment",
+      "com.apple.developer.icloud-container-identifiers",
+      "com.apple.developer.icloud-services",
+      "com.apple.developer.location.push",
+      "com.apple.developer.networking.HotspotConfiguration",
+      "com.apple.developer.networking.wifi-info",
+      "com.apple.developer.siri",
+      "com.apple.developer.ubiquity-container-identifiers",
+      "com.apple.developer.ubiquity-kvstore-identifier",
+      "com.apple.developer.usernotifications.communication",
+      "com.apple.developer.usernotifications.time-sensitive",
+      "com.apple.security.application-groups",
+      "keychain-access-groups"
+    ],
+    "privacy": {
+      "NSAppleMusicUsageDescription": "Allow access apple music to play music",
+      "NSCalendarsUsageDescription": "Allow access to the calendar to save events",
+      "NSCameraUsageDescription": "Make video calls and take pictures on imo",
+      "NSContactsUsageDescription": "imo syncs phone numbers from your address book to imo servers to help you connect with other imo users",
+      "NSFaceIDUsageDescription": "Allow imo to use Face ID.",
+      "NSLocalNetworkUsageDescription": "imo uses local network to make calls with your friends nearby",
+      "NSLocationAlwaysAndWhenInUseUsageDescription": "imo needs your location to show nearby places",
+      "NSLocationWhenInUseUsageDescription": "imo needs your location to show nearby places",
+      "NSMicrophoneUsageDescription": "Make calls and record videos on imo",
+      "NSPhotoLibraryAddUsageDescription": "Use imo to share photos with your friends",
+      "NSPhotoLibraryUsageDescription": "Use imo to share photos with your friends",
+      "NSRemindersUsageDescription": "App需要您的同意,才能访问提醒事项",
+      "NSSiriUsageDescription": "Use Siri to call and message your friends on imo",
+      "NSSpeechRecognitionUsageDescription": "Transcribe voice messages",
+      "NSTouchIDUsageDescription": "Allow imo to use Touch ID.",
+      "NSUserTrackingUsageDescription": "We want to get this access to recommend more personalized content for you and reduce the display of irrelevant advertisements."
+    }
+  },
+  "versions": [
+    {
+      "version": "2026.12.2",
+      "buildVersion": "2026.12.0204",
+      "date": "2026-12-29",
+      "minOSVersion": "15.0",
+      "localizedDescription": "Initial upload — forces AccountInfo._isPremium true, enables the premium honor predicate, and suppresses client ad requests.",
+      "downloadURL": "https://example.invalid/wh1sky/imo-2026.12.2.ipa",
+      "size": 136552952,
+      "sha256": "7a8fc9f2d3cb1eb0c9e0b390f4d7356a63951b74bd9dc1805d0531688eabeec3"
+    }
+  ]
+}
