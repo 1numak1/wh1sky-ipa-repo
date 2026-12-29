@@ -1,0 +1,299 @@
+{
+    "name": "wh1sky's IPA Repo",
+    "identifier": "com.wh1sky.iparepo",
+    "subtitle": "Cracked iOS apps, packaged for LiveContainer.",
+    "description": "A LiveContainer source for patched, unsigned iOS apps. IPA files are hosted outside this repository; this repo only holds the AltStore-format apps.json, icons and metadata. Client-side unlocks only: server-enforced limits remain, app extensions are unsupported, and nothing here is affiliated with the original developers.",
+    "tintColor": "38bdf8",
+    "iconURL": "assets/source-icon.png",
+    "headerURL": "assets/header.jpg",
+    "apps": [
+        {
+            "beta": false,
+            "name": "Duolingo: Language & Chess",
+            "bundleIdentifier": "com.duolingo.DuolingoMobile",
+            "developerName": "Duolingo",
+            "subtitle": "Language lessons with client-side Plus/Max flags unlocked",
+            "version": "7.152.1",
+            "versionDate": "2026-12-26",
+            "versionDescription": "Initial upload — forces DUOUser/SubscriptionState subscription flags true, disables client ad flags, and replaces the English Terms row with a credit link.",
+            "downloadURL": "https://example.invalid/wh1sky/Duolingo-7.152.1.ipa",
+            "localizedDescription": "Duolingo's language-learning app with its local subscription getters forced to Plus/Max, client ad flags disabled, and the Terms row repurposed as a credit link. Hearts, energy, course gating and Max AI features are still enforced by Duolingo's servers, so this is a UI/flag unlock rather than a server-side subscription.",
+            "iconURL": "apps/duolingo/icon.png",
+            "tintColor": "58cc02",
+            "category": "lifestyle",
+            "size": 207864955,
+            "screenshotURLs": [],
+            "appPermissions": {
+                "entitlements": [
+                    "aps-environment",
+                    "com.apple.developer.applesignin",
+                    "com.apple.developer.associated-domains",
+                    "com.apple.developer.devicecheck.appattest-environment",
+                    "com.apple.developer.family-controls",
+                    "com.apple.developer.in-app-payments",
+                    "com.apple.developer.kernel.extended-virtual-addressing",
+                    "com.apple.developer.kernel.increased-memory-limit",
+                    "com.apple.developer.usernotifications.communication",
+                    "com.apple.developer.usernotifications.time-sensitive",
+                    "com.apple.security.application-groups",
+                    "keychain-access-groups"
+                ],
+                "privacy": {
+                    "NSAlarmKitUsageDescription": "Your Streak Alarm will only go off if you’re about to lose your streak.",
+                    "NSBluetoothAlwaysUsageDescription": "Bluetooth allows you to connect MIDI devices.",
+                    "NSCalendarsFullAccessUsageDescription": "We’ll add a daily learning event to your calendar.",
+                    "NSCalendarsWriteOnlyAccessUsageDescription": "We'll add a reminder to your calendar before your free trial ends.",
+                    "NSCameraUsageDescription": "Take a photo to use for your Duolingo profile.",
+                    "NSContactsUsageDescription": "Your contacts will be securely uploaded to Duolingo to help you find friends.",
+                    "NSLocationWhenInUseUsageDescription": "Duolingo uses your current location to find nearby events.",
+                    "NSMicrophoneUsageDescription": "Speaking is essential to language learning.",
+                    "NSMotionUsageDescription": "Duolingo uses motion data to personalize your experience.",
+                    "NSPhotoLibraryAddUsageDescription": "Duolingo saves visual app content to your Photos library when you choose to download it.",
+                    "NSPhotoLibraryUsageDescription": "Find an existing photo to use for your Duolingo profile.",
+                    "NSRemindersFullAccessUsageDescription": "We'll add a learning to-do to your Reminders.",
+                    "NSSpeechRecognitionUsageDescription": "Speaking is essential to language learning.",
+                    "NSUserTrackingUsageDescription": "This will be used to show ads relevant to you."
+                }
+            },
+            "versions": [
+                {
+                    "version": "7.152.1",
+                    "buildVersion": "7.152.1.1",
+                    "buildNumber": "7.152.1.1",
+                    "date": "2026-12-26",
+                    "localizedDescription": "Initial upload — forces DUOUser/SubscriptionState subscription flags true, disables client ad flags, and replaces the English Terms row with a credit link.",
+                    "downloadURL": "https://example.invalid/wh1sky/Duolingo-7.152.1.ipa",
+                    "size": 207864955,
+                    "minOSVersion": "18.0"
+                }
+            ]
+        },
+        {
+            "beta": false,
+            "name": "imo – International Calls & Chat",
+            "bundleIdentifier": "imoimiphone",
+            "developerName": "imo.im",
+            "subtitle": "Ad-free client, Premium UI and profile flags unlocked",
+            "version": "2026.12.2",
+            "versionDate": "2026-12-29",
+            "versionDescription": "Initial upload — forces AccountInfo._isPremium true, enables the premium honor predicate, and suppresses client ad requests.",
+            "downloadURL": "https://example.invalid/wh1sky/imo-2026.12.2.ipa",
+            "localizedDescription": "imo's messaging and calling app with its client-side Premium flag forced true, the Premium honor predicate enabled, and ad-suppression predicates forced on. Premium profile/UI affordances and ad-free paths are unlocked locally; cloud storage, visitor history, caller tunes and other server-enforced quotas are not.",
+            "iconURL": "apps/imo/icon.png",
+            "tintColor": "1d8fe1",
+            "category": "social",
+            "size": 136552952,
+            "screenshotURLs": [],
+            "appPermissions": {
+                "entitlements": [
+                    "aps-environment",
+                    "com.apple.developer.applesignin",
+                    "com.apple.developer.associated-domains",
+                    "com.apple.developer.avfoundation.multitasking-camera-access",
+                    "com.apple.developer.icloud-container-environment",
+                    "com.apple.developer.icloud-container-identifiers",
+                    "com.apple.developer.icloud-services",
+                    "com.apple.developer.location.push",
+                    "com.apple.developer.networking.HotspotConfiguration",
+                    "com.apple.developer.networking.wifi-info",
+                    "com.apple.developer.siri",
+                    "com.apple.developer.ubiquity-container-identifiers",
+                    "com.apple.developer.ubiquity-kvstore-identifier",
+                    "com.apple.developer.usernotifications.communication",
+                    "com.apple.developer.usernotifications.time-sensitive",
+                    "com.apple.security.application-groups",
+                    "keychain-access-groups"
+                ],
+                "privacy": {
+                    "NSAppleMusicUsageDescription": "Allow access apple music to play music",
+                    "NSCalendarsUsageDescription": "Allow access to the calendar to save events",
+                    "NSCameraUsageDescription": "Make video calls and take pictures on imo",
+                    "NSContactsUsageDescription": "imo syncs phone numbers from your address book to imo servers to help you connect with other imo users",
+                    "NSFaceIDUsageDescription": "Allow imo to use Face ID.",
+                    "NSLocalNetworkUsageDescription": "imo uses local network to make calls with your friends nearby",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription": "imo needs your location to show nearby places",
+                    "NSLocationWhenInUseUsageDescription": "imo needs your location to show nearby places",
+                    "NSMicrophoneUsageDescription": "Make calls and record videos on imo",
+                    "NSPhotoLibraryAddUsageDescription": "Use imo to share photos with your friends",
+                    "NSPhotoLibraryUsageDescription": "Use imo to share photos with your friends",
+                    "NSRemindersUsageDescription": "App需要您的同意,才能访问提醒事项",
+                    "NSSiriUsageDescription": "Use Siri to call and message your friends on imo",
+                    "NSSpeechRecognitionUsageDescription": "Transcribe voice messages",
+                    "NSTouchIDUsageDescription": "Allow imo to use Touch ID.",
+                    "NSUserTrackingUsageDescription": "We want to get this access to recommend more personalized content for you and reduce the display of irrelevant advertisements."
+                }
+            },
+            "versions": [
+                {
+                    "version": "2026.12.2",
+                    "buildVersion": "2026.12.0204",
+                    "buildNumber": "2026.12.0204",
+                    "date": "2026-12-29",
+                    "localizedDescription": "Initial upload — forces AccountInfo._isPremium true, enables the premium honor predicate, and suppresses client ad requests.",
+                    "downloadURL": "https://example.invalid/wh1sky/imo-2026.12.2.ipa",
+                    "size": 136552952,
+                    "minOSVersion": "15.0"
+                }
+            ]
+        },
+        {
+            "beta": false,
+            "name": "TeraBox: 1TB Cloud & AI Space",
+            "bundleIdentifier": "com.dubox.drive",
+            "developerName": "TeraBox",
+            "subtitle": "Premium Plus client flags and privilege gates unlocked",
+            "version": "4.31.1",
+            "versionDate": "2026-12-26",
+            "versionDescription": "Initial upload — reports Premium Plus, extends VIP expiry, unlocks privilege gates, and repurposes the settings website row as a credit link.",
+            "downloadURL": "https://example.invalid/wh1sky/TeraBox-4.31.1.ipa",
+            "localizedDescription": "TeraBox cloud storage client patched so its local premium manager reports Premium Plus, with VIP end time extended and Flutter/native privilege checks following the unlocked state. Ad-gating paths that consult the premium manager are disabled. Storage quota, transfer limits, VIP download nodes and membership are still validated by TeraBox's servers.",
+            "iconURL": "apps/terabox/icon.png",
+            "tintColor": "2d6cff",
+            "category": "utilities",
+            "size": 268869666,
+            "screenshotURLs": [],
+            "appPermissions": {
+                "entitlements": [
+                    "aps-environment",
+                    "com.apple.developer.applesignin",
+                    "com.apple.developer.associated-domains",
+                    "com.apple.developer.devicecheck.appattest-environment",
+                    "com.apple.developer.kernel.extended-virtual-addressing",
+                    "com.apple.developer.kernel.increased-memory-limit",
+                    "com.apple.security.application-groups",
+                    "keychain-access-groups"
+                ],
+                "privacy": {
+                    "NSAppleMusicUsageDescription": "Please allow TeraBox to access your music library.",
+                    "NSCalendarsFullAccessUsageDescription": "TeraBox needs full access to your calendar to create a dedicated calendar and add your reservation reminders.",
+                    "NSCalendarsUsageDescription": "TeraBox needs access to your calendar to add your reservation reminders.",
+                    "NSCameraUsageDescription": "If it is not allowed, you will not be able to use functions such as avatar and user feedback to take pictures in TeraBox.",
+                    "NSContactsUsageDescription": "If not allowed, you will not be able to get the contact email of the address book to share in TeraBox.",
+                    "NSFaceIDUsageDescription": "Authentic with Face ID to continue",
+                    "NSLocationAlwaysAndWhenInUseUsageDescription": "Please allow TeraBox to get your location",
+                    "NSLocationAlwaysUsageDescription": "Please allow TeraBox to get your location",
+                    "NSLocationUsageDescription": "Please allow TeraBox to get your location",
+                    "NSLocationWhenInUseUsageDescription": "Please allow TeraBox to get your location",
+                    "NSMicrophoneUsageDescription": "Please allow TeraBox to accees your Microphone",
+                    "NSPhotoLibraryAddUsageDescription": "If it is not allowed, functions such as uploading photos and saving photos cannot be used normally in TeraBox.",
+                    "NSPhotoLibraryUsageDescription": "You are recommended to 『enable acccess to all photos』, the ultra-large space of TeraBox can save beautiful moments in your life",
+                    "NSUserTrackingUsageDescription": "Please allow TeraBox to provide personalized activities and services to reduce unnecessary ad pushes."
+                }
+            },
+            "versions": [
+                {
+                    "version": "4.31.1",
+                    "buildVersion": "4.31.1.1",
+                    "buildNumber": "4.31.1.1",
+                    "date": "2026-12-26",
+                    "localizedDescription": "Initial upload — reports Premium Plus, extends VIP expiry, unlocks privilege gates, and repurposes the settings website row as a credit link.",
+                    "downloadURL": "https://example.invalid/wh1sky/TeraBox-4.31.1.ipa",
+                    "size": 268869666,
+                    "minOSVersion": "15.0"
+                }
+            ]
+        },
+        {
+            "beta": false,
+            "name": "(Not Boring) Camera",
+            "bundleIdentifier": "com.andyworks.camera",
+            "developerName": "Andy Works",
+            "subtitle": "Super + Lifetime membership state pinned client-side",
+            "version": "1.66",
+            "versionDate": "2026-12-26",
+            "versionDescription": "Initial upload — 8 patch sites pin the membership accessor, paywall checks and plan to Super + Lifetime; the membership screen gets a credit link.",
+            "downloadURL": "https://example.invalid/wh1sky/NotBoringCamera-1.66.ipa",
+            "localizedDescription": "(Not Boring) Camera with its membership gate, paywall checks and SimpleCore membership model pinned to an active Super + Lifetime state. The membership screen shows a credit row instead of the community link. RevenueCat is untouched and still refreshes; the patches pin the resulting local state. Capture and widget extensions are not patched.",
+            "iconURL": "apps/notboring-camera/icon.png",
+            "tintColor": "d4d4d8",
+            "category": "photo-video",
+            "size": 162263953,
+            "screenshotURLs": [],
+            "appPermissions": {
+                "entitlements": [
+                    "com.apple.developer.associated-domains",
+                    "com.apple.developer.kernel.increased-memory-limit",
+                    "com.apple.security.application-groups"
+                ],
+                "privacy": {
+                    "NSCameraUsageDescription": "The camera will be used to take photos.",
+                    "NSLocationWhenInUseUsageDescription": "Securely attach location to photos.",
+                    "NSPhotoLibraryAddUsageDescription": "The library will be used to store photos.",
+                    "NSPhotoLibraryUsageDescription": "The library will be used to store photos."
+                }
+            },
+            "versions": [
+                {
+                    "version": "1.66",
+                    "buildVersion": "3",
+                    "buildNumber": "3",
+                    "date": "2026-12-26",
+                    "localizedDescription": "Initial upload — 8 patch sites pin the membership accessor, paywall checks and plan to Super + Lifetime; the membership screen gets a credit link.",
+                    "downloadURL": "https://example.invalid/wh1sky/NotBoringCamera-1.66.ipa",
+                    "size": 162263953,
+                    "minOSVersion": "18.2"
+                }
+            ]
+        },
+        {
+            "beta": false,
+            "name": "VPN Super Unlimited Proxy",
+            "bundleIdentifier": "mobi.mobilejump.freevpn",
+            "developerName": "MobileJump",
+            "subtitle": "PremiumService flags unlocked — experimental on LiveContainer",
+            "version": "2.66.1",
+            "versionDate": "2026-12-26",
+            "versionDescription": "Initial upload — retargets the PremiumService witness table to always report premium and repurposes the 'Rate us' row as a credit link.",
+            "downloadURL": "https://example.invalid/wh1sky/VpnSuper-2.66.1.ipa",
+            "localizedDescription": "VPN Super with its Swift PremiumService witness table retargeted to always report premium and an in-app credit row added to the burger menu. The app's tunnel, notification and OpenVPN logic lives in four app extensions that are untouched. LiveContainer cannot register app extensions, so the VPN tunnel and notifications will likely not work inside LiveContainer.",
+            "iconURL": "apps/vpn-super/icon.png",
+            "tintColor": "0a9bff",
+            "category": "utilities",
+            "size": 92107510,
+            "screenshotURLs": [],
+            "appPermissions": {
+                "entitlements": [
+                    "aps-environment",
+                    "com.apple.developer.applesignin",
+                    "com.apple.developer.networking.networkextension",
+                    "com.apple.developer.networking.vpn.api",
+                    "com.apple.security.application-groups",
+                    "keychain-access-groups"
+                ],
+                "privacy": {
+                    "NSUserTrackingUsageDescription": "This helps our ad partners deliver personalized ads to you."
+                }
+            },
+            "versions": [
+                {
+                    "version": "2.66.1",
+                    "buildVersion": "1223081213",
+                    "buildNumber": "1223081213",
+                    "date": "2026-12-26",
+                    "localizedDescription": "Initial upload — retargets the PremiumService witness table to always report premium and repurposes the 'Rate us' row as a credit link.",
+                    "downloadURL": "https://example.invalid/wh1sky/VpnSuper-2.66.1.ipa",
+                    "size": 92107510,
+                    "minOSVersion": "16.0"
+                }
+            ]
+        }
+    ],
+    "news": [
+        {
+            "title": "Initial drop: five cracked iOS apps",
+            "identifier": "2026-12-30-initial-drop",
+            "caption": "Duolingo, imo, TeraBox, (Not Boring) Camera and VPN Super are in the source. IPA links are hosted externally — set each download URL with the Publish app workflow.",
+            "date": "2026-12-30",
+            "tintColor": "38bdf8",
+            "notify": false
+        },
+        {
+            "title": "VPN Super is experimental on LiveContainer",
+            "identifier": "2026-12-30-vpn-super-note",
+            "caption": "LiveContainer cannot register app extensions, so VPN Super's tunnel and notification extensions will not work. Treat it as a research build.",
+            "date": "2026-12-30",
+            "tintColor": "f59e0b",
+            "notify": false
+        }
+    ]
+}
